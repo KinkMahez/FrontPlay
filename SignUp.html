@@ -1,0 +1,369 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontPlay - Sign Up</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<style>
+    @font-face {
+        font-family: "Mont";
+        src: url(font/Mont-HeavyDEMO.otf);
+    }
+    @font-face {
+        font-family: "MontLight";
+        src: url(font/Mont-ExtraLightDEMO.otf);
+    }
+    @font-face {
+        font-family: "Pixel";
+        src: url(font/VCR_OSD_MONO_1.001.ttf);
+    }
+    @font-face {
+        font-family: "Minecraft";
+        src: url(font/Minecraft.ttf);
+    }
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    body {
+        background: linear-gradient(to left, #1b1b1bec, #0f0f0f, #000000);
+    }
+
+    .input-box {
+        position: relative;
+        margin-bottom: 15px;
+        transition: border-color 0.3s ease;
+    }
+    .input-box #logoL {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #999;
+        font-size: 16px;
+    }
+    .input-box input {
+        width: 100%;
+        padding: 12px 12px 12px 38px;
+        border: none;
+        border-radius: 8px;
+        background-color: #1a1a1a;
+        color: #fff;
+        font-size: 14px;
+        outline: none;
+        transition: all 0.2s ease;
+        border: 2px solid #a54bc08c;
+    }
+
+    .input-box input:focus {
+        background-color: #1a1a1a;
+        border: 2px solid #9740ad;
+    }
+
+    .btn1 {
+        border: none;
+        width: 100%;
+        color: white;
+        background-color: #ab45b4fd;
+        padding: 15px 7px;
+        border-radius: 24px;
+        cursor: pointer;
+        margin-top: 32px;
+        transition: 0.2s;
+    }
+
+    .btn1:hover {
+        background-color: #9132e9;
+        transform: translateY(-2px);
+        box-shadow: 0px 4px 12px rgba(207, 122, 233, 0.3);
+    }
+
+    .btn1:active {
+        opacity: 0.9;
+    }
+
+    .wrapper {
+        display: flex;
+        padding-top: 17px;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .form-lgn img {
+        width: 48px;
+        margin: 0 auto;
+        border: 1px solid rgb(0, 0, 0);
+        border-radius: 50%;
+    }
+
+    .form-lgn {
+        width: 30%;
+        height: 80vh;
+        background-color: rgb(27, 27, 27);
+        border-radius: 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 50px;
+        gap: 10px;
+        margin-right: 38px;
+        box-shadow: 1px 1px 12px 1px rgba(0, 0, 0, 0.45);
+        -webkit-box-shadow: 1px 1px 12px 1px rgba(0, 0, 0, 0.45);
+        -moz-box-shadow: 1px 1px 12px 1px rgba(0, 0, 0, 0.45);
+    }
+
+    #notif {
+        font-family: "Quicksand", sans-serif;
+        font-size: 0.8em;
+        color: rgb(221, 35, 35);
+        position: absolute;
+    }
+    .form-lgn h1 {
+        text-align: center;
+        font-family: "Mont", sans-serif;
+        font-size: 4em;
+        color: white;
+    }
+    .form-lgn h3 {
+        text-align: center;
+        font-family: "Montlight", sans-serif;
+        font-size: 1.2em;
+        color: white;
+        font-weight: 450;
+    }
+    form {
+        margin-top: 23px;
+    }
+    .fa-eye,
+    .fa-eye-slash {
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: #888;
+    }
+    .side-img {
+        width: 70%;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        height: 97.3vh;
+    }
+
+    .side-img img {
+        width: 28vw;
+        max-width: 364px;
+        height: auto;
+        filter: drop-shadow(-13px 1px 11px #b024c21f);
+        position: relative;
+        object-fit: contain;
+        object-position: bottom;
+    }
+
+    .sign {
+        text-align: center;
+        margin-top: 20px;
+        font-family: "Quicksand", sans-serif;
+        color: white;
+    }
+    .form-lgn p a {
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: bold;
+        font-family: "Quicksand", sans-serif;
+        transition: 0.2s;
+    }
+    .form-lgn p a:hover {
+        color: rgb(209, 66, 197);
+    }
+    @keyframes bounce {
+        0% {
+            transform: translateY(0);
+        }
+
+        20% {
+            transform: translateY(-9px);
+        }
+
+        40% {
+            transform: translateY(0);
+        }
+
+        60% {
+            transform: translateY(-6px);
+        }
+
+        80% {
+            transform: translateY(0);
+        }
+
+        100% {
+            transform: translateY(0);
+        }
+    }
+    .input-box input {
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .input-box.error input {
+        border-color: #e63946;
+        box-shadow: 0 0 6px rgba(230, 57, 70, 0.5);
+    }
+    .input-box.bouncing {
+        animation: bounce 0.7s;
+    }
+    #typo {
+         font-family: "Noto Sans JP", sans-serif;
+         color: white;
+         width: 20px;
+         position: absolute;
+         font-size: 3.4rem;
+         right: -100;
+         text-shadow: 4px 4px 5px rgba(157,24,174,0.77);
+    }
+     #typo2 {
+         font-family: "Noto Sans JP", sans-serif;
+         color: white;
+         width: 20px;
+         position: absolute;
+         font-size: 3.4rem;
+         
+         bottom: 70;
+         left: 700;
+         text-shadow: 2px 3px 5px rgba(157,24,174,0.77);
+    }
+    .typoWrap {
+        position: relative;
+    }
+    .typoWrap2 {
+        position: relative;
+    }
+    .tampung {
+        position: relative;
+    }
+    
+
+
+</style>
+
+<body>
+    <div class="wrapper">
+        <div class="typoWrap">
+          <h1 id="typo">マヘズ</h1>
+        </div>
+        <div class="typoWrap2">
+          <h1 id="typo2">马赫兹</h1>
+        </div>
+        <div class="side-img">
+            <img src="img/revisi.png" alt="">
+        </div>
+        <div class="form-lgn">
+            <img src="img/FPNew.png" alt="" />
+            <h1>Sign up</h1>
+            <h3>Let's Get Started!</h3>
+            <form action="" id="my-form">
+                <div class="input-box" id="input-box">
+                    <i id="logoL" class="fa fa-user"></i>
+                    <input type="text" placeholder="Username" id="username" />
+                </div>
+                <div class="input-box" id="input-box">
+                    <i id="logoL" class="fa fa-envelope"></i>
+                    <input type="email" placeholder="Email address" id="email" />
+                </div>
+
+                <div class="input-box" id="input-box">
+                    <i id="logoL" class="fa fa-lock"></i>
+                    <input type="password" placeholder="Password" id="password" />
+                    <i id="togglePassword" class="fa-solid fa-eye"></i>
+                </div>
+                <div class="input-box" id="input-box">
+                    <i id="logoL" class="fa fa-lock-open"></i>
+                    <input type="password" placeholder="Confirm Password" id="confirm-password" />
+                    <i id="togglePassword2" class="fa-solid fa-eye"></i>
+                </div>
+                <div class="tampung">
+                <p id="notif"></p>
+                </div>
+                <button type="submit" class="btn1">Sign Up</button>
+            </form>
+            <p class="sign">Already have an account? <a href="Login.html">Login</a></p>
+        </div>
+
+
+        <script>
+            const notify = document.getElementById("notif");
+            const email = document.getElementById("email");
+            const password = document.getElementById("password");
+            const username = document.getElementById("username");
+            const confirmPass = document.getElementById("confirm-password");
+            const form = document.getElementById("my-form");
+            const inputs = document.querySelectorAll(".input-box");
+            const toggle = document.getElementById("togglePassword");
+            const toggle2 = document.getElementById("togglePassword2");
+
+            toggle.addEventListener("click", () => {
+                // Cek type input
+                const type =
+                    password.getAttribute("type") === "password" ? "text" : "password";
+                password.setAttribute("type", type);
+
+                // Ganti icon biar interaktif
+                toggle.classList.toggle("fa-eye");
+                toggle.classList.toggle("fa-eye-slash");
+            });
+
+            toggle2.addEventListener("click", () => {
+                // Cek type input
+                const type =
+                    confirmPass.getAttribute("type") === "password" ? "text" : "password";
+                confirmPass.setAttribute("type", type);
+
+                // Ganti icon biar interaktif
+                toggle2.classList.toggle("fa-eye");
+                toggle2.classList.toggle("fa-eye-slash");
+            });
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+                const emailVal = email.value.trim();
+                const passwordVal = password.value.trim();
+                const usernameVal = username.value.trim();
+                const conspassVal = confirmPass.value.trim();
+
+
+                if (emailVal === "" || passwordVal === "" || usernameVal === "" || conspassVal === "") {
+                    notify.innerHTML = "*isi semua field!";
+                    setError(true);
+                } else if (passwordVal !== conspassVal) {
+                    notify.innerHTML = "*password tidak sesuai"
+                    setError(true);
+                } else {
+                    window.location.href = "index.html";
+
+                }
+            });
+
+            function setError(isError) {
+                inputs.forEach((box) => {
+                    if (isError) {
+                        box.classList.add("error");
+
+                        // Reset animasi biar bisa diulang tiap klik
+                        box.classList.remove("bouncing");
+                        void box.offsetWidth; // trigger reflow
+                        box.classList.add("bouncing");
+                    } else {
+                        box.classList.remove("error");
+                    }
+                });
+            }
+        </script>
+
+</body>
+
+</html>
